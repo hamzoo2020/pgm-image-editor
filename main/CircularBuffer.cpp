@@ -83,4 +83,46 @@ void CircularBuffer<T>::clear() {
 	this->front = 0;
 	this->back = 0;
 }
+template <typename T>
+CircularBuffer<T>::Iterator::Iterator(CircularBuffer<T>* buffer, int index) {
+	this->buffer = buffer;
+	this->index = index;
+}
+template <typename T>
+T& CircularBuffer<T>::Iterator::operator*() const {
+	return (*this->buffer)[this->index];
+}
+template <typename T>
+typename CircularBuffer<T>::Iterator&
+CircularBuffer<T>::Iterator::operator++() {
+	++this->index;
+	return *this;
+}
+template <typename T>
+typename CircularBuffer<T>::Iterator //Vracamo objekat, jer ako bi vracali temp kao adresu, a temp se unistava pri zavrsetku funkcije 
+CircularBuffer<T>::Iterator::operator++(int) {
+	Iterator temp = *this;
+	this->index++;
+	return temp;
+}
+template <typename T>
+bool CircularBuffer<T>::Iterator::operator==(const Iterator& it) const {
+	if (it.index == this->index && this->buffer == it.buffer) return true;
+	else return false;
+}
+template <typename T>
+bool CircularBuffer<T>::Iterator::operator!=(const Iterator& it) const {
+	return !(*this == it);
+}
+template <typename T>
+typename CircularBuffer<T>::Iterator
+CircularBuffer<T>::begin() {
+	return Iterator(this, 0);
+}
+template <typename T>
+typename CircularBuffer<T>::Iterator
+CircularBuffer<T>::end() {
+	return Iterator(this, this->size());
+}
+
 

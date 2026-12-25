@@ -30,5 +30,19 @@ public:
 	void clear();
 	CircularBuffer(const CircularBuffer&) = delete;
 	CircularBuffer& operator=(const CircularBuffer&) = delete;
+	class Iterator {
+	private:
+		CircularBuffer<T>* buffer;
+		int index;
+	public:
+		Iterator(CircularBuffer<T>* buffer, int index);
+		T& operator*() const;
+		Iterator& operator++();
+		Iterator operator++(int);
+		bool operator==(const Iterator& it) const;
+		bool operator!=(const Iterator& it) const;
+	};
+	Iterator begin();
+	Iterator end();
 };
 
