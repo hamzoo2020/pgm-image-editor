@@ -13,5 +13,6 @@ public:
 	void apply(Image& i) override;
 	void undo(Image& i) override;
 	void redo(Image& i) override;
+	std::string getDescription() override;
 };
 

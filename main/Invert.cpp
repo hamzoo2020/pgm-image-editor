@@ -11,6 +11,9 @@ void Invert::undo(Image& i) {
 void Invert::redo(Image& i) {
 	apply(i);
 }
+std::string getDescription() {
+	return "INVERT";
+}
 
 
 

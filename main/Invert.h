@@ -7,5 +7,6 @@ public:
 	void undo(Image& i) override;
 	void redo(Image& i) override;
 	~Invert() = default;
+	std::string getDescription() override;
 };
 

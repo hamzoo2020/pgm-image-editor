@@ -35,3 +35,7 @@ void Rotate::undo(Image& i) {
 void Rotate::redo(Image& i) {
 	apply(i);
 }
+std::string Rotate::getDescription() {
+	if (clockwise) return "ROTATE_CW";
+	else return "ROTATE_CCW";
+}

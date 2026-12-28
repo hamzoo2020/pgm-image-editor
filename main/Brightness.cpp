@@ -30,3 +30,6 @@ void Brightness::undo(Image& i) {
 void Brightness::redo(Image& i) {
 	apply(i);
 }
+std::string Brightness::getDescription() {
+	return "BRIGHTNESS " + std::to_string(this->d);
+}
