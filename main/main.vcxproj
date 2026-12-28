@@ -139,7 +139,20 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="CircularBuffer.cpp" />
+    <ClCompile Include="Image.cpp" />
+    <ClCompile Include="Invert.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="PGMHandler.cpp" />
+    <ClCompile Include="Rotate.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CircularBuffer.h" />
+    <ClInclude Include="Image.h" />
+    <ClInclude Include="Invert.h" />
+    <ClInclude Include="PGMHandler.h" />
+    <ClInclude Include="Rotate.h" />
+    <ClInclude Include="Transformation.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
