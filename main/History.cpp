@@ -37,6 +37,7 @@ void History::printHistory() {
         std::cout << "HISTORY EMPTY" << "\n";
     }
     else {
+        std::cout << "HISTORY:" << "\n";
         int i = 0;
         for (auto& it : this->buffer) {
             if (i < this->current) std::cout << i + 1 << ". " << it->getDescription() << "\n";
