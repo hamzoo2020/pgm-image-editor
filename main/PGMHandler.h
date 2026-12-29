@@ -7,9 +7,8 @@ class PGMHandler
 private:
 	std::string filename;
 public:
-	PGMHandler();
+	PGMHandler(std::string);
 	Image load() const;
 	void save(const Image& i) const;
-	void setFileName(std::string filename);
 };
 

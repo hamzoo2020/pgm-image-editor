@@ -6,10 +6,7 @@
 
 using namespace std;
 
-PGMHandler::PGMHandler() {
-	this->filename = "";
-}
-void PGMHandler::setFileName(string filename) {
+PGMHandler::PGMHandler(string filename) {
 	this->filename = filename;
 }
 Image PGMHandler::load() const {
