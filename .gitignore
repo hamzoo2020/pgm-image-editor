@@ -8,3 +8,5 @@ x86/
 *.pdb
 *.ilk
 *.user
+*.txt
+*.pgm

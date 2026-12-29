@@ -139,7 +139,12 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="CircularBuffer.cpp" />
+    <ClCompile Include="Brightness.cpp" />
+    <ClCompile Include="CircularBuffer.tpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="CommandParser.cpp" />
+    <ClCompile Include="History.cpp" />
     <ClCompile Include="Image.cpp" />
     <ClCompile Include="Invert.cpp" />
     <ClCompile Include="main.cpp" />
@@ -147,7 +152,10 @@
     <ClCompile Include="Rotate.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Brightness.h" />
     <ClInclude Include="CircularBuffer.h" />
+    <ClInclude Include="CommandParser.h" />
+    <ClInclude Include="History.h" />
     <ClInclude Include="Image.h" />
     <ClInclude Include="Invert.h" />
     <ClInclude Include="PGMHandler.h" />

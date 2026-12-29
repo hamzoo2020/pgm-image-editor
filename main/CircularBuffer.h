@@ -46,3 +46,4 @@ public:
 	Iterator end();
 };
 
+#include "CircularBuffer.tpp"
